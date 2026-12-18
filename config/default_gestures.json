@@ -1,0 +1,132 @@
+[
+  {
+    "id": "index_point",
+    "name": "Index Pointing",
+    "description": "Extend only the index finger to move the mouse cursor smoothly across the screen.",
+    "default_action": "move_cursor",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 0,
+    "icon": "point"
+  },
+  {
+    "id": "pinch_click",
+    "name": "Thumb-Index Pinch",
+    "description": "Pinch thumb and index finger together briefly to perform a left mouse click.",
+    "default_action": "left_click",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 300,
+    "icon": "pinch"
+  },
+  {
+    "id": "double_pinch",
+    "name": "Double Pinch",
+    "description": "Perform two quick pinches in succession to trigger a double-click.",
+    "default_action": "double_click",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 450,
+    "icon": "double_click"
+  },
+  {
+    "id": "pinch_hold",
+    "name": "Pinch & Hold",
+    "description": "Hold thumb and index finger pinched together to drag and drop items.",
+    "default_action": "drag_drop",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 200,
+    "icon": "drag"
+  },
+  {
+    "id": "two_finger_scroll",
+    "name": "Two-Finger Scroll",
+    "description": "Extend index and middle fingers together and move vertically or horizontally to scroll.",
+    "default_action": "scroll",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 50,
+    "icon": "scroll"
+  },
+  {
+    "id": "peace_right_click",
+    "name": "Peace / V-Sign",
+    "description": "Hold index and middle fingers apart in a V-shape to trigger a right-click.",
+    "default_action": "right_click",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 500,
+    "icon": "right_click"
+  },
+  {
+    "id": "thumb_up",
+    "name": "Thumb Up",
+    "description": "Extend thumb upward with other fingers curled to increase system volume.",
+    "default_action": "volume_up",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 350,
+    "icon": "volume_up"
+  },
+  {
+    "id": "thumb_down",
+    "name": "Thumb Down",
+    "description": "Extend thumb downward with other fingers curled to decrease system volume.",
+    "default_action": "volume_down",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 350,
+    "icon": "volume_down"
+  },
+  {
+    "id": "open_palm",
+    "name": "Open Palm",
+    "description": "Show all five fingers open to activate or resume gesture recognition.",
+    "default_action": "resume_recognition",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 800,
+    "icon": "palm"
+  },
+  {
+    "id": "closed_fist",
+    "name": "Closed Fist",
+    "description": "Close all fingers into a fist to pause gesture recognition safely.",
+    "default_action": "pause_recognition",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 800,
+    "icon": "fist"
+  },
+  {
+    "id": "three_finger_switch",
+    "name": "Three-Finger Gesture",
+    "description": "Extend index, middle, and ring fingers to switch applications or trigger a custom shortcut.",
+    "default_action": "switch_window",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 700,
+    "icon": "three_fingers"
+  },
+  {
+    "id": "swipe_left",
+    "name": "Swipe Left",
+    "description": "Move hand briskly to the left for previous media track or previous slide.",
+    "default_action": "media_prev",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 700,
+    "icon": "swipe_left"
+  },
+  {
+    "id": "swipe_right",
+    "name": "Swipe Right",
+    "description": "Move hand briskly to the right for next media track or next slide.",
+    "default_action": "media_next",
+    "enabled": true,
+    "sensitivity": 1.0,
+    "cooldown_ms": 700,
+    "icon": "swipe_right"
+  }
+]
